@@ -1,20 +1,20 @@
 {
-  "name": "qoi",
-  "package": "qoi",
-  "version": "1.0.0",
-  "title": "مكتبة qoi — مكتبة qoi للغة APL للغة APL",
-  "description": "مكتبة qoi للغة APL. كلمات عربية للغة APL تلف حزمة qoi.",
-  "entry": "qoi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qoi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qoi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qoi"
+ "name": "qoi",
+ "package": "qoi",
+ "version": "1.0.0",
+ "title": "مكتبة qoi للغة APL",
+ "description": "مكتبة qoi للغة APL. كلمات عربية للغة APL تلف حزمة qoi.",
+ "entry": "qoi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qoi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qoi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qoi"
 }
